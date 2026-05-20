@@ -1,0 +1,70 @@
+# Credentials & secrets — NEVER commit
+*.env
+*.env.*
+.env
+credentials/
+*credentials*
+*-token*
+*-cookies*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+private/
+
+# Browser profiles
+.cloakbrowser-profiles/
+chrome-*-profile/
+*-profile/
+Cookies
+Cookies-journal
+
+# Personal data
+*tracker*.md
+memory/
+sessions/
+.hermes/
+output/
+
+# Build & cache
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+.venv/
+venv/
+dist/
+build/
+.next/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temp
+*.log
+*.tmp
+tmp/
+temp/
+shots/
+*-shots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+!docs/**/*.png
+!docs/**/*.jpg
+
+# Reconnaissance / debug artifacts
+*-recon.*
+*-page.html
+*-state.json
+*-debug.*
