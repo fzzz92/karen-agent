@@ -119,19 +119,32 @@ Karen is in active daily use by the operator for:
 - **Voice mode** — TTS reply for hands-free workflows
 - **Cron jobs** — scheduled monitoring (Gmail polling, airdrop tracker refresh, notification routing)
 
-## Why I'm applying for Xiaomi MiMo Token Plan
+## Active Development & Roadmap
 
-Two concrete asks:
+Karen is under active development with a focus on **autonomous code generation and self-healing workflows**. See [ROADMAP.md](./ROADMAP.md) for detailed Q2-Q3 2026 plans.
 
-1. **Cost-routing layer** — Karen's secondary tasks (form field classification, airdrop site recon parsing, daily activity summaries, content variants) currently route to Claude Sonnet because the routing layer is single-provider. A Token Plan would let me wire MiMo-V2.5-Pro as the cheap-tier executor while keeping Claude for the hard reasoning. This unlocks 5-10x more routine workflow per dollar.
+### Current priorities (June 2026):
 
-2. **Indonesian-language polish** — Karen's primary operator (and target user community) is Indonesian. Claude's Indonesian is competent but stiff for casual `lu/gue` conversation. MiMo-V2.5 is a serious candidate for handling the Indonesian conversational layer because of its bilingual training base. I want to A/B test it for the conversational + content-generation paths.
+1. **GPT Pro / Codex integration** for autonomous script generation
+   - Self-healing browser automation scripts
+   - Natural language → working code pipeline
+   - Skill authoring from conversation transcripts
 
-Concrete deliverables planned within 30 days of grant:
+2. **Multi-LLM cost optimization**
+   - Task classification and routing (reasoning vs mechanical)
+   - Provider fallback chain with cost tracking
+   - Indonesian-language polish via bilingual models
 
-- New routing skill `mimo-routing` documenting which task classes go to MiMo vs Claude vs DeepSeek with measured cost-per-task
-- Public benchmark of MiMo-V2.5 on Indonesian conversational quality (vs Claude Sonnet baseline)
-- Integration of MiMo as a configurable fallback model in the OpenClaw persona, contributed back to the framework
+3. **Autonomous debugging**
+   - Error trace parsing → automated fix generation
+   - Test-then-deploy verification
+   - 24/7 unmanned operation feasibility
+
+**Why GPT Pro matters for Karen:**
+- Current bottleneck: manual scripting for each new airdrop campaign (2-4 hours per campaign)
+- Target: agent generates working automation from task description alone
+- Impact: 10x faster iteration, enabling Karen to handle 20+ concurrent campaigns
+- Measurable: can A/B test Codex-generated vs manually-written scripts on success rate
 
 ## Repository layout
 
