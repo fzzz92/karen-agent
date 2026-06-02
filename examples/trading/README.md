@@ -4,17 +4,19 @@ Production trading scripts showcasing Karen's backtesting and live trading capab
 
 ## Files
 
-### `donchian-breakout-backtest.py`
-**Donchian channel breakout strategy backtesting**
+### `ema200-donchian-backtest.py`
+**Donchian channel breakout with EMA200 trend filter**
 
 - Multi-pair backtesting (6 top-volume pairs)
-- EMA200 trend filter to reduce whipsaws
+- EMA200 trend filter: only long above EMA200, only short below
+- Donchian breakout: 20/10 periods (entry/exit channels)
 - Risk-reward ratio: 2:1 minimum
 - Position sizing: 1% risk per trade, max 3 concurrent positions
-- Timeframe: YTD (Year-to-date) validation
-- Performance metrics: win rate, Sharpe ratio, max drawdown, profit factor
+- Timeframe: M30 decision, M3 execution
+- Validation period: YTD (Year-to-date)
 
 **Key features:**
+- Trend-following bias reduces whipsaws in ranging markets
 - Vectorized backtesting for speed
 - Proper stop-loss and take-profit placement
 - Trade-level logging for post-analysis
@@ -84,8 +86,8 @@ Production trading scripts showcasing Karen's backtesting and live trading capab
 
 ### Backtesting
 ```bash
-# Run single backtest
-python donchian-breakout-backtest.py
+# Run EMA200 + Donchian backtest
+python ema200-donchian-backtest.py
 
 # Walk-forward validation
 python walk-forward-analysis.py

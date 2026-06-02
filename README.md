@@ -178,7 +178,7 @@ Karen is under active development with a focus on **autonomous trading strategy 
 │   └── credential-management/
 └── examples/                  # trading scripts and tools
     ├── trading/
-    │   ├── donchian-breakout-backtest.py
+    │   ├── ema200-donchian-backtest.py
     │   ├── walk-forward-analysis.py
     │   ├── live-bot-bybit.py
     │   └── strategy-optimizer.py
